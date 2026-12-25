@@ -39,7 +39,7 @@
   ],
   "dependencies": {
     "commander": "^15.0.0",
-    "glob": "^14.0.6",
+    "glob": "^15.0.9",
     "image-js": "^1.6.0"
   },
   "optionalDependencies": {
